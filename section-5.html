@@ -1,1 +1,261 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 5 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 5 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-2.html">第 2 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Comparison of image, video and audio compression technologies.">
+<title>Comparison of Compression Technologies | Section 5</title>
+<style>
+:root{--ink:#252a2b;--muted:#687174;--paper:#f6f3ed;--card:#fffefa;--accent:#bd684d;--accent2:#dfb49e;--line:#e7dfd5;--dark:#202829}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:radial-gradient(circle at 85% 20%,#59463d 0,transparent 35%),linear-gradient(125deg,#202829,#343c3b);color:#fff;padding:58px max(24px,calc((100vw - 1160px)/2)) 54px}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:#e4b9a5;font-size:.76rem;font-weight:700}
+.report-title{font-size:clamp(2.2rem,5vw,4.3rem);line-height:1.08;max-width:900px;margin:18px 0;color:#fff}
+.subtitle{max-width:850px;color:#e4e6e1;font-size:1.08rem}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.pill{border:1px solid #78807c;border-radius:99px;padding:6px 12px;color:#f2e9df;font-size:.83rem}
+.layout{max-width:1160px;margin:34px auto;padding:0 22px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:30px}
+aside{position:sticky;top:22px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 8px 28px #3c30200b}
+aside strong{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 12px}
+aside a{display:block;text-decoration:none;color:#4b5554;padding:8px 10px;border-radius:8px;font-size:.92rem}
+aside a:hover{background:#f3e8df;color:#8d4937}
+main{min-width:0}
+main>h2{font-size:1.75rem;line-height:1.25;margin:54px 0 18px;padding-top:8px;border-top:2px solid var(--accent2)}
+main>h2:first-child{margin-top:0}
+h3{font-size:1.2rem;margin:30px 0 10px;color:#8c4e3b}
+p{margin:12px 0;color:#3f4848}
+ul{padding-left:24px}
+li{margin:8px 0;color:#3f4848}
+.table-wrap{overflow-x:auto;margin:20px 0 28px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:560px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eee5dc;color:#57483f;font-weight:700}
+tr:last-child td{border-bottom:0}
+.note{background:#f3e8df;border-left:4px solid var(--accent);padding:13px 16px;margin:20px 0;border-radius:0 8px 8px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card b{display:block;color:#8c4e3b}
+a{color:#9b543e}
+footer{margin-top:70px;padding:30px 22px;text-align:center;background:var(--dark);color:#c8ceca;font-size:.86rem}
+@media(max-width:850px){
+.layout{display:block;margin:22px auto}
+aside{position:static;margin-bottom:26px;display:flex;flex-wrap:wrap;gap:4px}
+aside strong{width:100%}
+aside a{padding:6px 9px}
+header{padding:42px 24px}
+.cards{grid-template-columns:1fr}
+}
+@media print{
+aside{display:none}
+.layout{display:block;max-width:none}
+body{background:white}
+header{print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="eyebrow">Multimedia Communications / Final Project</div>
+<h1 class="report-title">Comparison of Compression Technologies</h1>
+<p class="subtitle">A practical comparison of image, video, and audio formats, focusing on file size, quality, computing requirements, and compatibility.</p>
+<div class="meta">
+<span class="pill">Section 5</span>
+<span class="pill">Image · Video · Audio</span>
+<span class="pill">Technology comparison</span>
+</div>
+</header>
+
+<div class="layout">
+
+<aside>
+<strong>Section navigation</strong>
+<a href="#overview">Overview</a>
+<a href="#image">Image formats</a>
+<a href="#video">Video codecs</a>
+<a href="#audio">Audio formats</a>
+<a href="#computing">Computing requirements</a>
+<a href="#compatibility">Compatibility</a>
+<a href="#selection">How to choose</a>
+<a href="#references">References</a>
+</aside>
+
+<main>
+
+<h2 id="overview">Overview</h2>
+
+<p>Compression makes multimedia files easier to store, upload, and send over a network. However, a smaller file is not automatically the best choice. Some formats reduce file size by removing information, while others preserve the original data but may produce larger files. The best format depends on what the file will be used for and which devices need to open it.</p>
+
+<p>This section compares common formats introduced in the other parts of the project. The comparison is grouped by media type because image, video, and audio files use different measures and should not be ranked against one another directly.</p>
+
+<div class="cards">
+<div class="card">
+<b>File size</b>
+How much storage or network data is needed?
+</div>
+<div class="card">
+<b>Quality</b>
+How much visual or audio detail is retained?
+</div>
+<div class="card">
+<b>Practical use</b>
+How much processing power and device support are required?
+</div>
+</div>
+
+<h2 id="image">Image compression comparison</h2>
+
+<p>Image formats make different trade-offs between file size, image detail, transparency, and software support. JPEG is widely used for photographs, while PNG is useful when lossless quality or transparency matters. WebP and AVIF offer modern compression options and can reduce image size, but the result depends on the image and encoding settings.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Format</th><th>Compression</th><th>File size and quality</th><th>Compatibility and common use</th></tr>
+</thead>
+<tbody>
+<tr><td><b>JPEG</b></td><td>Lossy</td><td>Usually compact for photographs; repeated saving may introduce artifacts.</td><td>Very widely supported; suitable for everyday photos.</td></tr>
+<tr><td><b>PNG</b></td><td>Lossless</td><td>Preserves image data; photographic files can be relatively large.</td><td>Very widely supported; useful for screenshots, graphics, and transparency.</td></tr>
+<tr><td><b>WebP</b></td><td>Lossy or lossless</td><td>Often provides smaller files than older formats at comparable visual quality.</td><td>Supported by modern browsers; useful for website images.</td></tr>
+<tr><td><b>AVIF</b></td><td>Lossy or lossless</td><td>Can achieve high compression efficiency; encoding may require more processing.</td><td>Support is growing; check older software and devices before using it everywhere.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>In Google's stated test conditions, lossy WebP images are typically 25–34% smaller than comparable JPEG images, while lossless WebP images are typically about 26% smaller than PNG images. These figures are examples from the documentation, not guaranteed results for every image.</p>
+
+<h2 id="video">Video compression comparison</h2>
+
+<p>Video codecs reduce the amount of data needed to represent moving pictures. They can use information within a frame and similarities between frames. Newer codecs can often deliver similar visual quality at a lower bitrate, but encoding speed, decoding workload, and hardware support also matter.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Codec</th><th>Compression efficiency</th><th>Processing considerations</th><th>Typical use</th></tr>
+</thead>
+<tbody>
+<tr><td><b>H.264 / AVC</b></td><td>Established and effective</td><td>Broad hardware and software support; practical for many devices.</td><td>General video playback, recording, and streaming.</td></tr>
+<tr><td><b>H.265 / HEVC</b></td><td>Generally more efficient than H.264 at comparable quality</td><td>Encoding can be more demanding; support varies by platform and device.</td><td>High-resolution video, including many 4K workflows.</td></tr>
+<tr><td><b>AV1</b></td><td>Designed for high compression efficiency</td><td>Software encoding can be computationally demanding; hardware support continues to expand.</td><td>Web video and streaming where lower bitrate is valuable.</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note">
+<b>Important:</b> A codec's efficiency should be compared at similar visual quality and under the same test conditions. Resolution, frame rate, encoder settings, and hardware can all change the result.
+</div>
+
+<h2 id="audio">Audio compression comparison</h2>
+
+<p>Audio formats are often divided into lossy and lossless compression. Lossy formats reduce file size by removing audio information that may be less noticeable to listeners. Lossless formats reduce redundancy while preserving the original audio data, so the decoded signal can be reconstructed exactly.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Format</th><th>Compression</th><th>Main strength</th><th>Typical use</th></tr>
+</thead>
+<tbody>
+<tr><td><b>MP3</b></td><td>Lossy</td><td>Very broad compatibility and relatively small files.</td><td>Everyday music playback and sharing.</td></tr>
+<tr><td><b>AAC</b></td><td>Lossy</td><td>Good quality at practical bitrates in many use cases.</td><td>Streaming, mobile devices, and video soundtracks.</td></tr>
+<tr><td><b>Opus</b></td><td>Lossy</td><td>Designed for a wide range of bitrates and low-delay communication.</td><td>Voice calls, online meetings, and real-time audio.</td></tr>
+<tr><td><b>FLAC</b></td><td>Lossless</td><td>Preserves the original audio data after decoding.</td><td>Archiving and high-quality music libraries.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Audio quality depends on more than the format name. Bitrate, encoder settings, source material, sample rate, and listening conditions all affect the result. A fair comparison should use the same source audio and clearly state the settings.</p>
+
+<h2 id="computing">Computing requirements</h2>
+
+<p>Encoding means creating the compressed file, while decoding means opening or playing it. These two tasks do not always require the same amount of processing. Some newer formats take longer to encode but can still play smoothly when the device has a suitable hardware decoder.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Format / codec</th><th>Encoding workload (general)</th><th>Decoding workload (general)</th><th>What can affect it?</th></tr>
+</thead>
+<tbody>
+<tr><td>JPEG / PNG</td><td>Low to moderate</td><td>Generally low</td><td>Image size, compression level, and software implementation.</td></tr>
+<tr><td>WebP</td><td>Moderate; varies by mode</td><td>Generally low to moderate</td><td>Lossy or lossless mode and encoder settings.</td></tr>
+<tr><td>AVIF</td><td>Can be relatively high</td><td>Moderate; device-dependent</td><td>Encoder preset, image size, and hardware support.</td></tr>
+<tr><td>H.264</td><td>Moderate</td><td>Often efficient on supported hardware</td><td>Resolution, frame rate, bitrate, and hardware acceleration.</td></tr>
+<tr><td>H.265 / HEVC</td><td>Often higher than H.264</td><td>Device-dependent</td><td>Encoder settings, resolution, and dedicated hardware support.</td></tr>
+<tr><td>AV1</td><td>Can be high for software encoding</td><td>Depends on hardware and software support</td><td>Encoder implementation and availability of hardware decoding.</td></tr>
+<tr><td>MP3 / AAC / Opus</td><td>Generally low to moderate</td><td>Generally low</td><td>Bitrate, encoder implementation, and real-time requirements.</td></tr>
+<tr><td>FLAC</td><td>Varies with compression level</td><td>Generally modest</td><td>Compression setting and processor performance.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The workload descriptions above are general guidance, not a benchmark ranking. Actual performance depends on the device, software version, encoder settings, and whether hardware acceleration is available.</p>
+
+<h2 id="compatibility">Compatibility</h2>
+
+<p>Compatibility is important when a file needs to work across different browsers, operating systems, phones, computers, and media players. Older formats such as JPEG, PNG, MP3, and H.264 have very broad support. Newer formats such as AVIF and AV1 are increasingly supported, but older devices or software may still need an alternative format.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Format</th><th>General compatibility</th><th>Check before choosing</th></tr>
+</thead>
+<tbody>
+<tr><td>JPEG / PNG / MP3</td><td>Very broad</td><td>Usually safe choices when older-device support is important.</td></tr>
+<tr><td>WebP / AAC</td><td>Broad on modern platforms</td><td>Test very old browsers, players, or editing software.</td></tr>
+<tr><td>AVIF / AV1</td><td>Growing support</td><td>Check older systems and hardware decoding support.</td></tr>
+<tr><td>H.264</td><td>Very broad</td><td>Often a practical choice for wide distribution.</td></tr>
+<tr><td>H.265 / HEVC</td><td>Varies by platform</td><td>Check browser, operating system, hardware, and licensing conditions.</td></tr>
+<tr><td>Opus / FLAC</td><td>Supported by many modern tools</td><td>Check the target player, application, and media container.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="selection">How to choose a format</h2>
+
+<p>There is no single format that is best for every situation. The choice should match the purpose of the file and the devices that will use it.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Situation</th><th>Formats to consider</th><th>Reason</th></tr>
+</thead>
+<tbody>
+<tr><td>Everyday website photos</td><td>JPEG or WebP</td><td>JPEG is widely supported; WebP can reduce transfer size.</td></tr>
+<tr><td>Transparent graphics or screenshots</td><td>PNG or WebP</td><td>Both can support transparency; choose based on quality and software support.</td></tr>
+<tr><td>Smaller modern image files</td><td>AVIF or WebP</td><td>Useful when image size matters; test quality and compatibility.</td></tr>
+<tr><td>Video for broad playback</td><td>H.264</td><td>Its support across devices and platforms is well established.</td></tr>
+<tr><td>High-resolution video</td><td>H.265 or AV1</td><td>Can reduce bitrate at comparable quality, subject to device support.</td></tr>
+<tr><td>Everyday music playback</td><td>MP3 or AAC</td><td>Practical lossy formats with broad support.</td></tr>
+<tr><td>Real-time voice communication</td><td>Opus</td><td>Designed for interactive audio and low-delay use.</td></tr>
+<tr><td>Lossless music archiving</td><td>FLAC</td><td>Preserves the original audio data after decoding.</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note">
+<b>Key takeaway:</b> Choose a format by balancing file size, quality, processing requirements, and compatibility. A smaller file is useful only if the resulting quality and playback support still meet the needs of the application.
+</div>
+
+<h2 id="references">References</h2>
+
+<ul>
+<li>Google Developers. <i>WebP Compression Techniques.</i> <a href="https://developers.google.com/speed/webp/docs/compression" target="_blank" rel="noopener">Official documentation</a>.</li>
+<li>MDN Web Docs. <i>Image file type and format guide.</i> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" target="_blank" rel="noopener">Open reference</a>.</li>
+<li>MDN Web Docs. <i>Web video codec guide.</i> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs" target="_blank" rel="noopener">Open reference</a>.</li>
+<li>MDN Web Docs. <i>Web audio codec guide.</i> <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Audio_codecs" target="_blank" rel="noopener">Open reference</a>.</li>
+<li>Valin, J.-M., Vos, K., &amp; Terriberry, T. (2012). <i>RFC 6716: Definition of the Opus Audio Codec.</i> IETF. <a href="https://www.rfc-editor.org/rfc/rfc6716.html" target="_blank" rel="noopener">RFC 6716</a>.</li>
+<li>van Beurden, M. Q. C., &amp; Weaver, A. (2024). <i>RFC 9639: Free Lossless Audio Codec (FLAC).</i> IETF. <a href="https://www.rfc-editor.org/rfc/rfc9639.html" target="_blank" rel="noopener">RFC 9639</a>.</li>
+<li>Grois, D., Nguyen, T., &amp; Marpe, D. (2016). <i>Coding Efficiency Comparison of AV1/VP9, H.265/MPEG-HEVC, and H.264/MPEG-AVC Encoders.</i> IEEE Picture Coding Symposium. <a href="https://doi.org/10.1109/PCS.2016.7906321" target="_blank" rel="noopener">DOI</a>.</li>
+<li>Laude, T. et al. (2019). <i>A Comprehensive Video Codec Comparison.</i> APSIPA Transactions on Signal and Information Processing. <a href="https://doi.org/10.1017/ATSIP.2019.23" target="_blank" rel="noopener">DOI</a>.</li>
+</ul>
+
+</main>
+</div>
+
+<footer>
+Multimedia Communications · Final Group Project · Section 5: Comparison of Compression Technologies
+</footer>
+
+</body>
+</html>
